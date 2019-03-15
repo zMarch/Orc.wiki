@@ -1,0 +1,1 @@
+Welcome to the Orc wiki! In this wiki we plan to document all of the commands available individually, along with some other stuff over the next while, along with some of the design decisions that went into Orc.
