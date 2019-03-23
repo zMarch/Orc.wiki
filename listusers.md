@@ -7,17 +7,17 @@ listusers - lists users in passwd with login shells
 ### Synopsis
 
 ```
-getinfo
+listusers
 ```
 
 ### Description
 
-getinfo lists all user in the passwd with a login shell.
+listusers lists all user in the passwd with a login shell.
 
 A login shell is each program listed in the /etc/shells files.
 Users with shell nologin and false are never listed. Typical nologin and false are not in “shells”. But also if these programs are in the “shells” the user with this shells will be not listed.
 
-getinfo lists the user names to stdout.
+listusers lists the user names to stdout.
 
 ### Example
 
