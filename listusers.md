@@ -1,5 +1,9 @@
 ## listusers
 
+Internal Orc function to be used in the Orc script.
+
+Users of Orc should use the getusers function.
+
 ### Name
 
 listusers - lists users in passwd with login shells
