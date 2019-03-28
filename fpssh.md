@@ -20,7 +20,7 @@ Prinst the SSH keys of this hosts.
 
 ### Example
 
-Run the function. There are no command line arguments.
+Gets the public SSH keys of the host ssh.example.com.
 ```
 $ fsssh ssh.example.com
 ```
