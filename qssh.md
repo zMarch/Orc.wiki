@@ -26,7 +26,7 @@ The arguments could be ssh options.
 
 To call qssh with special characters in the password:
 ```
-$ qsu 'my password' server.example.com
+$ qssh 'my password' server.example.com
 ```
 
 ## Files
