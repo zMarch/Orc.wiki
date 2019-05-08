@@ -16,6 +16,11 @@ dropsuid basically drops a tiny SUID shell written in ASM wherever. You'll need 
 
 dropsuid writes the binary program code to stdout.
 
+### Restrictions
+
+Only Linux architectures i386 and x86_64 are supported,
+because the dropsuid command writes an ELF i386 binary file.
+
 ### Example
 
 Run the function. There are no command line arguments.
