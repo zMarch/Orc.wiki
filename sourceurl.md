@@ -31,6 +31,7 @@ Then execute the function with some arguments.
 ```
 $ source https://raw.githubusercontent.com/zMarch/Orc/master/resources/echo_function.sh
 $ echo_function arg1 arg2
+```
 
 Load the script file via proxy.
 ```
