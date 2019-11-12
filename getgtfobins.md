@@ -2,7 +2,7 @@
 
 ### Name
 
-getgtfobins - pulls down the list of current gtfobins and checks to see which are installed in your $PATH
+getgtfobins - pulls down the list of current gtfobins and checks to see which are installed.
 
 ### Synopsis
 
@@ -14,8 +14,10 @@ getgtfobins
 
 getgtfobins pulls down the list of current [gtfobins](https://gtfobins.github.io/).
 The listed commands are extracted from the HTML.
-Each command is checked if it is callable (installed in your $PATH).
-The result is printed for each command in a line.
+Each command is checked if it is installed in your $PATH.
+If a command is not in $PATH then the file is searched on the system. Any matching executable will be listed.
+The files found in $PATH and in the filesystem are listed.
+Summary lines are written as last lines.
 
 getgtfobins writes the findings to stdout.
 
